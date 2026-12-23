@@ -12,6 +12,8 @@ AI helps interpret business requirements, asks clarifying questions, proposes so
 
 The important distinction? It's not simply about using AI to write code. It's about rethinking the development workflow around human-AI collaboration.
 
+![AI-DLC: What Project Managers Should Know. A mountain path through Inception, Construction and Operations](AI-DLC%20Project%20Management%20Mountain%20Guide.png)
+
 ## The three phases
 
 AI-DLC introduces three main phases:
