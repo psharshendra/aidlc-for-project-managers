@@ -2,6 +2,8 @@
 
 *The SDLC isn't going away. But the way we plan, build and deliver software is changing fast. AI-DLC is part of that shift: AI can help turn business intent into plans, designs, code and tests, while people remain accountable for decisions and outcomes.*
 
+![AI-DLC: What Project Managers Should Know. A mountain path through Inception, Construction and Operations](AI-DLC%20Project%20Management%20Mountain%20Guide.png)
+
 ## What is AI-DLC?
 
 AI-Driven Development Life Cycle (AI-DLC) is a methodology introduced by AWS that places AI at the centre of the software development process.
@@ -11,8 +13,6 @@ Instead of treating AI as just another coding assistant, AI-DLC changes how the 
 AI helps interpret business requirements, asks clarifying questions, proposes solutions and generates implementation artefacts. The team provides context, challenges assumptions, makes decisions and validates the results.
 
 The important distinction? It's not simply about using AI to write code. It's about rethinking the development workflow around human-AI collaboration.
-
-![AI-DLC: What Project Managers Should Know. A mountain path through Inception, Construction and Operations](AI-DLC%20Project%20Management%20Mountain%20Guide.png)
 
 ## The three phases
 
