@@ -49,8 +49,6 @@ These aren't just new names for existing practices. They reflect a different app
 
 ## What changes for Project Managers?
 
-This is where things get interesting.
-
 **1. Decision-making becomes a bottleneck.**
 
 AI can generate plans, documentation and implementation proposals quickly. But if approvals still take two or three days, the overall delivery process won't benefit much.
@@ -99,7 +97,7 @@ These questions are particularly important in enterprise and regulated environme
 
 No. Although AWS introduced the methodology, AWS Labs has published open-source AI-DLC workflows that can be used with multiple AI coding environments.
 
-The current implementation supports:
+Supported tools include:
 
 - Claude Code
 - Kiro IDE and CLI
@@ -165,5 +163,3 @@ What do you think will be the most important skill for Project Managers in the n
 - AI-DLC Overview – https://aws.amazon.com/lp/ai-dlc/
 - AI-Driven Development Life Cycle – https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/
 - AI-DLC Workflows – https://github.com/awslabs/aidlc-workflows/
-
-#AIDLC #ProjectManagement #ArtificialIntelligence #SoftwareDevelopment #Agile #DigitalTransformation #FutureOfWork #AILeadership #PMO
